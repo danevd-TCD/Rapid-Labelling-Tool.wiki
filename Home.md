@@ -11,6 +11,8 @@ The process of categorising and annotation these input images is laborious and t
 
 Known limitations of the software as it stands (2020-04-09):
 
+* Currently only accepts input in .jpg format. Meant to add support for .png and other formats that PILLOW can convert, but ran out of time and was afraid to touch the file import code section so close to the deadline.
+
 * No user sessions in the image navigation: when a user navigates forwards/backwards through images, their work is not saved if they decide to revisit a particular image later on. That is to say: when a user selects the annotations for an image, those annotations are written to a file; however, if the user navigates away, and then back to this same image, their previously-entered values are **not** remembered and updated back as they were. This is not an impossible feature, but was simply infeasible due to project time constraints
 
 * Edge cases exist where a user may accidentally block file access to the output folder if they have already navigated to it. I believe the answer to this is a try/except clause, but this issue surfaced late in development and I consider it enough of an edge case as to be unlikely to occur in real use.
